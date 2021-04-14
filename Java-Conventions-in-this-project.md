@@ -10,3 +10,7 @@ There must be a /config directory. It must include
 * logger.properties
 * one or more *.xml configuration files.
 Those files are found in each of the dependency config folders. For instance, elasticsearch requires both provider-config.xml, and mappings.json 
+
+### Building
+In general, maven code to build is this
+<pre>mvn clean install -DskipTests</pre>
