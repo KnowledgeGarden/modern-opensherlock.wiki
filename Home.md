@@ -9,3 +9,4 @@ Note: That architectural document documents many components which are part of th
 Future components will include
 * Deep Question Answering
 * Literature-based Discovery
+* Theory Formation - Discovery (akin to Eurisko)
